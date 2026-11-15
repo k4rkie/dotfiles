@@ -109,7 +109,16 @@
     # --- System/GTK Foundation libraries ---
     glib
     gsettings-desktop-schemas
+
+    # --- Qt theming ---
+    kdePackages.qt6ct
   ];
+
+  environment.sessionVariables = {
+    QT_QPA_PLATFORMTHEME = "qt6ct";
+    QT_PLUGIN_PATH = [ "${pkgs.kdePackages.qt6ct}/lib/qt-6/plugins" ];
+  };
+
   services.gvfs.enable = true;
   services.udisks2.enable = true;
   services.devmon.enable = true;
@@ -117,6 +126,8 @@
   services.upower.enable = true;
 
   virtualisation = {
+    waydroid.enable = true;
+    waydroid.package = pkgs.waydroid-nftables;
     containers.registries.search = [ "docker.io" "quay.io" ];
     docker.enable = true;
     podman = {
@@ -125,8 +136,20 @@
     };
   };
 
+
   programs.bash.enable = true;
   programs.auto-cpufreq.enable = true;
+
+  services.auto-cpufreq.settings = {
+    battery = {
+      governor = "powersave";
+      turbo = "never";
+    };
+    charger = {
+      governor = "powersave";
+      turbo = "auto";
+    };
+  };
 
   programs.nh = {
     enable = true;
@@ -196,6 +219,7 @@
     enable = true;
     binfmt = true;
   };
+  documentation.man.generateCaches = true;
 
   services.greetd = {
     enable = true;

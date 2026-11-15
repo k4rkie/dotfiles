@@ -14,7 +14,7 @@ return {
       -- blink.cmp + nvim defaults have didChangeWatchedFiles.dynamicRegistration = false
       local base_caps = require("blink.cmp").get_lsp_capabilities({
         workspace = {
-          didChangeWatchedFiles = { dynamicRegistration = false, relativePatternSupport = false },
+          didChangeWatchedFiles = { dynamicRegistration = true, relativePatternSupport = true },
           fileOperations = {
             dynamicRegistration = true,
             didCreate = true,

@@ -100,6 +100,8 @@ in
     tree-sitter
     uv
     wallust
+    eza
+    go-grip
 
     # --- Editors & Notes ---
     neovim
@@ -135,8 +137,8 @@ in
     adw-gtk3
 
     # --- Media, Graphics & Audio ---
-    gimp
     krita
+    kdePackages.kdenlive
     audacity
     mpv
     imv
@@ -147,7 +149,6 @@ in
 
     # --- Terminal Utilities & Navigation ---
     tmux
-    tealdeer
     yazi
     fd
     ripgrep

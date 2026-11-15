@@ -25,7 +25,7 @@ window {
     padding:                     6px;
     border:                      1px solid;
     border-color:                #080808;
-    border-radius:               4px;
+    border-radius:               0px;
     cursor:                      "default";
 }
 /*****----- Listview -----*****/

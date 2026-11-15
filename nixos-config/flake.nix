@@ -10,7 +10,7 @@
     };
 
     mangowm = {
-      url = "github:mangowm/mango/0.18.2";
+      url = "github:mangowm/mango/0.18.5";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

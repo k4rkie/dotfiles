@@ -41,6 +41,9 @@ end, { desc = "Find projects" })
 vim.keymap.set("n", "<leader>fh", function()
   Snacks.picker.help()
 end, { desc = "Help Pages" })
+vim.keymap.set("n", "<leader>mp", function()
+  Snacks.picker.man()
+end, { desc = "Help Pages" })
 
 -- Lsp
 vim.api.nvim_create_autocmd("LspAttach", {

@@ -7,13 +7,14 @@ HISTSIZE=100000
 HISTFILESIZE=100000
 HISTCONTROL=ignoredups:erasedups:ignorespace
 
-shopt -s histappend
-shopt -s checkwinsize
 shopt -s cdspell      
+shopt -s checkwinsize
 shopt -s dirspell
+shopt -s histappend
 
 # Share history across terminals + save immediately:
 PROMPT_COMMAND="history -a; history -n${PROMPT_COMMAND:+;$PROMPT_COMMAND}"
+PROMPT_DIRTRIM=3
 
 # Prompt
 style-prompt() {
@@ -67,10 +68,12 @@ alias gp="git push"
 alias gl="git log"
 
 # Env + PATH 
-export TERMINAL=foot
 export EDITOR=nvim
-export PAGER=less
 export MANPAGER=less
+export PAGER=less
+export TERMINAL=foot
+export XDG_UTILS_TERMINAL=foot
+export QT_QPA_PLATFORMTHEME=qt6ct
 
 export BUN_INSTALL="$HOME/.bun"
 export NVM_DIR="$HOME/.config/nvm"
