@@ -39,7 +39,7 @@ Rectangle {
         text: " :" + root.storageUsed
         font.family: FontConfig.fontFamily
         font.pixelSize: FontConfig.size
-        color: "#438c5e"
+        color: "#66c28a"
     }
 
     MouseArea {

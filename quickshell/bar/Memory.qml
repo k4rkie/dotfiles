@@ -36,10 +36,10 @@ Rectangle {
     Text {
         id: label
         anchors.centerIn: parent
-        text: " :" + root.percent + "%"
+        text: "󰘚 :" + root.percent + "%"
         font.family: FontConfig.fontFamily
         font.pixelSize: FontConfig.size
-        color: "#9faa7b"
+        color: "#beca95"
     }
 
     MouseArea {

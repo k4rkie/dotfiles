@@ -80,10 +80,7 @@ vim.opt.guicursor = {
 vim.api.nvim_create_autocmd("FileType", {
   pattern = "*",
   callback = function()
-    vim.opt_local.formatoptions = vim.opt_local.formatoptions
-        - "r"
-        - "o"
-        - "c"
+    vim.opt_local.formatoptions:remove({ "r", "o", "c" })
   end
 })
 

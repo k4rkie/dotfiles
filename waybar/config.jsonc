@@ -2,8 +2,8 @@
   "layer": "top",
   "position": "bottom",
   "height": 32,
-  "margin-left": 0,
-  "margin-right": 0,
+  "margin-left": 150,
+  "margin-right": 150,
   "reload_style_on_change": true,
   "modules-left": [
     "idle_inhibitor",
@@ -58,7 +58,7 @@
     }
   },
   "memory": {
-    "format": " :{percentage}%",
+    "format": "󰘚 :{percentage}%",
     "interval": 10,
     "on-click": "foot -a btop btop",
     "tooltip-format": "{used:0.1f}G/{total:0.1f}G used"
@@ -70,8 +70,8 @@
   "idle_inhibitor": {
     "format": "{icon}",
     "format-icons": {
-      "activated": "󰅶 :ON",
-      "deactivated": "󰾪 :OFF"
+      "activated": "󰅶 awake",
+      "deactivated": "󰾪 sleepy"
     },
     "tooltip": true,
     "tooltip-format": "Caffienate [{status}]"

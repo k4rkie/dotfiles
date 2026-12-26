@@ -45,7 +45,7 @@ Rectangle {
         anchors.centerIn: parent
         font.family: FontConfig.fontFamily
         font.pixelSize: FontConfig.size
-        color: "#d89868"
+        color: "#f0b07a"
         text: root.normalStateLabelText
     }
 

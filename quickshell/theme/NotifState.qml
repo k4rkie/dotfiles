@@ -4,18 +4,12 @@ import Quickshell
 import Quickshell.Services.Notifications
 
 // ── NotifState ───────────────────────────────────────────────────────────────
-// Owns the NotificationServer plus the history/toast models so the control
-// center page (NotifState.history) and the toast popup window
-// (NotifState.toasts) share one backend without cross-file coupling.
 Singleton {
     id: root
 
     property bool dndOn: false
-
-    // True shortly after (re)load. The server replays its retained tracked
-    // notifications into onNotification on every config reload; those must
-    // refresh the history but not re-toast on screen.
     property bool ready: false
+
     Component.onCompleted: bootDelay.restart()
     Timer {
         id: bootDelay

@@ -25,7 +25,7 @@ Singleton {
     readonly property color base0F: "#6e6a86"
 
     // Surfaces
-    readonly property color barBackground:     base00
+    readonly property color barBackground:     Qt.rgba(base00.r, base00.g, base00.b, 1.0)
     readonly property color barBorder:         base00
     
     readonly property color pillForeground:    base01

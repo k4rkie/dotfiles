@@ -70,7 +70,7 @@ Rectangle {
         width: root.buttonWidths[root.activeIndex] || 0
         height: 22
         anchors.verticalCenter: parent.verticalCenter
-        color: PanelColors.workspaceActive
+        color: "#b8d4da"
         visible: root.visibleTags.length > 0
         radius: 0
 
@@ -107,7 +107,7 @@ Rectangle {
                     text: root.labels[tagIndex]
                     font.family: FontConfig.fontFamily
                     font.pixelSize: FontConfig.size
-                    color: isActive ? PanelColors.barBackground : (area.containsMouse ? PanelColors.textAccent : PanelColors.workspaceInactive)
+                    color: isActive ? PanelColors.barBackground : (area.containsMouse ? PanelColors.textAccent : "#9590b0")
                 }
 
                 MouseArea {

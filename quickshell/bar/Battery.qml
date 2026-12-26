@@ -46,9 +46,9 @@ Rectangle {
         return icons[idx]
     }
     readonly property color iconColor: {
-        if (root.isCritical) return "#d87a78"
-        if (root.isWarning) return "#d89868"
-        return "#8ba5a0"
+        if (root.isCritical) return "#f08a88"
+        if (root.isWarning) return "#f0b07a"
+        return "#a8cfc8"
     }
 
     Row {
@@ -79,7 +79,7 @@ Rectangle {
                 font.pixelSize: 16
                 color: "#080610"
                 style: Text.Outline
-                styleColor: "#8ba5a0"
+                styleColor: "#a8cfc8"
             }
         }
 

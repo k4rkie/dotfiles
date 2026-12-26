@@ -79,6 +79,8 @@ export BUN_INSTALL="$HOME/.bun"
 export NVM_DIR="$HOME/.config/nvm"
 export PATH="$PATH:$BUN_INSTALL/bin:$HOME/.cargo/bin:$HOME/.local/bin:$HOME/scripts:$HOME/go/bin"
 export BAT_THEME="base16"
+export JAVA_HOME="$HOME/.local/jdks/jdk-25.0.5.1+2"
+export PATH="$JAVA_HOME/bin:$PATH"
 
 ## Enable colors in Less By:YSAP
 export LESS_TERMCAP_mb=$'\e[1;31m'
@@ -132,3 +134,4 @@ export PATH="/home/k4rkie/.local/bin:$PATH"
 if [[ $- == *i* ]] && command -v fzf >/dev/null; then
   eval "$(fzf --bash)"
 fi
+. "$HOME/.cargo/env"

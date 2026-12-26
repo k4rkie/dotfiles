@@ -14,8 +14,6 @@ Rectangle {
     border.width: 2
     radius: 0
 
-    // The parent PanelWindow, injected from StatusBar so QsMenuAnchor can anchor correctly.
-    // Falls back to QsWindow.window attached property if not provided.
     property var barWindow: QsWindow.window
 
     Row {
@@ -111,7 +109,6 @@ Rectangle {
                                     "hasMenu:", delegateRoot.modelData.hasMenu)
 
                         if (mouse.button === Qt.LeftButton) {
-                            // Waybar behavior: if an item has a menu (or is menu-only), left click pops up the menu!
                             if (delegateRoot.modelData.hasMenu || delegateRoot.modelData.onlyMenu) {
                                 delegateRoot.openTrayMenu()
                             } else {

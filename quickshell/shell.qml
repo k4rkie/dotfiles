@@ -11,7 +11,7 @@ import "controlcenter/components"
 import "bar"
 
 ShellRoot {
-    // ControlCenter {}
-    // NotifPopup {}
+    ControlCenter {}
+    NotifPopup {}
     StatusBar {}
 }

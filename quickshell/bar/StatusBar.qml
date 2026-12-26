@@ -11,8 +11,6 @@ PanelWindow {
     property bool barVisible: true
     property var clients: []
 
-    // Hidden while a visible client is fullscreen. Inactive workspaces
-    // report is_visible=false, so they are never affected.
     readonly property bool fullscreenActive: {
         for (let i = 0; i < clients.length; i++) {
             const c = clients[i]
@@ -21,8 +19,6 @@ PanelWindow {
         return false
     }
 
-    // Window geometry and reserved space never change, so fullscreen
-    // transitions cause no re-layout. Only the content hides.
     visible: barVisible
     exclusionMode: ExclusionMode.Auto
     exclusiveZone: 34
@@ -33,8 +29,8 @@ PanelWindow {
         right: true
     }
     margins {
-        left: 300
-        right: 300
+        left: 150
+        right: 150
     }
 
     implicitHeight: 34
@@ -106,8 +102,6 @@ PanelWindow {
             spacing: 8
 
             Memory {}
-            Separator {}
-            Storage {}
             Separator {}
             Battery {}
             Separator {}

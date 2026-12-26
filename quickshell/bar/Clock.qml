@@ -53,7 +53,7 @@ Rectangle {
         text: root.timeText
         font.family: FontConfig.fontFamily
         font.pixelSize: FontConfig.size
-        color: "#aaaaaa"
+        color: "#d0d0d0"
     }
 
     MouseArea {

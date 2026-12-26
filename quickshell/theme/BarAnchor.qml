@@ -3,15 +3,6 @@ import QtQuick
 import Quickshell
 
 // ── BarAnchor ─────────────────────────────────────────────────────────────────
-// Shared state that ties a popup (calendar, control center, etc.) to the bar
-// module that opened it. Bar widgets call setAnchor(this, id) before firing
-// their ipc toggle; popups read anchorCenterX to spawn nearby instead of a
-// hardcoded x/y.
-//
-// Coordinates: bar is PanelWindow { anchors: bottom+left+right, width=screenW,
-// height=32 }. So mapToItem(null).x == screen X. The overlay popups are
-// fullscreen PanelWindows (anchors all true) so parent.width == screenW, and
-// their inner card's x computed from anchorCenterX is directly comparable.
 Singleton {
     id: root
 
