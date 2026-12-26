@@ -11,7 +11,7 @@ mkdir -p "$CONFIG_DIR"
 
 # Core config directories
 configs=(
-    foot fastfetch hypr mako mango mpv nvim quickshell rofi 
+    dms environment.d foot fastfetch hypr mako mango mpv nvim quickshell rofi 
     swayosd wallust waybar yazi zathura zed
 )
 
@@ -39,4 +39,14 @@ rm -f "$HOME/.tmux.conf"
 ln -sfn "$DOTFILES_DIR/tmux/tmux.conf" "$HOME/.tmux.conf"
 echo "Linked ~/.tmux.conf"
 
-echo "Installation complete! Enjoy your rice."
+# Mango session systemd units: start DMS and XDG autostart with the session
+SYSTEMD_WANTS_DIR="$CONFIG_DIR/systemd/user/mango-session.target.wants"
+mkdir -p "$SYSTEMD_WANTS_DIR"
+ln -sfn /usr/lib/systemd/user/dms.service "$SYSTEMD_WANTS_DIR/dms.service"
+ln -sfn /usr/lib/systemd/user/xdg-desktop-autostart.target "$SYSTEMD_WANTS_DIR/xdg-desktop-autostart.target"
+echo "Enabled dms.service and xdg-desktop-autostart.target in mango-session.target"
+
+# Reload user systemd if it is running
+systemctl --user daemon-reload 2>/dev/null || true
+
+echo "Installation complete!"

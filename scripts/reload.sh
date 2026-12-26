@@ -1,8 +1,6 @@
 #!/usr/bin/env bash
-
-pkill -SIGUSR2 waybar
-
-pkill swayosd-server 
-swayosd-server >/dev/null 2>&1 &
-
-notify-send "Config" "Config reloaded" 
+# Reload MangoWM config and show a DMS toast.
+mmsg dispatch reload_config
+if ! dms ipc call toast info "Config reloaded" >/dev/null 2>&1; then
+  notify-send "Config" "Config reloaded"
+fi

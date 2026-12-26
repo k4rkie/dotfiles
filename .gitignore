@@ -4,3 +4,10 @@ mpd/state
 hardware-configuration.nix
 SHetup
 quickshell/settings.conf
+
+# DMS runtime/generated files (config is tracked; these are regenerated)
+dms/.firstlaunch
+dms/.changelog-*
+dms/firefox.css
+foot/dank-colors.ini
+mango/config.conf.backup.*
